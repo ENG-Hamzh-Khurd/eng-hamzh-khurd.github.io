@@ -40,10 +40,24 @@ Google's handling of data is described in the
   <li>The tool does not collect any data about viewers or other YouTube users.</li>
 </ul>
 
+<h2>Data retention and deletion</h2>
+<ul>
+  <li>Channel and video statistics are refreshed from the API once a day; each refresh overwrites the previous
+      snapshot of video titles and status.</li>
+  <li>Only publicly available numeric statistics (subscriber, view, like and comment counts) are kept as a
+      daily history, to track the channel's own growth.</li>
+  <li>The OAuth access token is stored in a local file on the owner's computer and is never uploaded anywhere.</li>
+  <li>All stored data can be deleted at any time by deleting the tool's folder and its private repository.</li>
+</ul>
+
 <h2>Revoking access</h2>
 <p>Access can be revoked at any time from
-<a href="https://myaccount.google.com/permissions">Google Account permissions</a>.
-Locally stored data is deleted by removing the tool's folder.</p>
+<a href="https://myaccount.google.com/permissions">Google Account permissions</a>
+(Security settings → Third-party apps with account access). After revocation the tool can no longer read or
+upload anything, and the stored token stops working.</p>
+
+<h2>Terms</h2>
+<p>Use of this tool is also covered by our <a href="terms.html">Terms of Service</a>.</p>
 
 <h2>Contact</h2>
 <p>Questions can be sent through the contact options on the "learn one" YouTube channel's About page.</p>
